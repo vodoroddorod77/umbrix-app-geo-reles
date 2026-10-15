@@ -1,21 +1,21 @@
 {
   "version": 1,
-  "generated_at": "2026-10-01T09:50:55Z",
+  "generated_at": "2026-10-15T08:03:00Z",
   "files": [
     {
       "name": "geosite-category-ads-all.srs",
-      "sha256": "e6613559d249c42037c8f2d6dba2769200b6bfa81a9d7b48b84faf3367fa3814",
-      "size": 1969699
+      "sha256": "593c0e370469e1490eb6319a30d0df90fda8e26d6c98accb04958028c9875de1",
+      "size": 1641612
     },
     {
       "name": "geosite-malware.srs",
-      "sha256": "403076c5a0eaea8f73fa00c96773f017cdaac5fcc3930739b14b00edc408a2bf",
-      "size": 4604865
+      "sha256": "5b241934aa2a9807b56a2b620e3af37710b6d2f931ef3af9423850636f88f97d",
+      "size": 3750258
     },
     {
       "name": "geosite-phishing.srs",
-      "sha256": "51adc47a929bed4b95329a587e370d15e377f8e4a5c80bc9e734c2a72701760b",
-      "size": 523097
+      "sha256": "4801b44931b146f01b4ef46659a4048633de93b107a1fc313d9e910addab30f2",
+      "size": 429367
     },
     {
       "name": "geosite-cryptominers.srs",
@@ -24,13 +24,13 @@
     },
     {
       "name": "geoip-phishing.srs",
-      "sha256": "c6130f2da42329b177664a8ff544d2f0280854f562d8af31c1e2cce67dba766b",
-      "size": 263
+      "sha256": "c8b534c0d0000e5bfe656256f66dc4c9244304885686727a343cdb6a087e9a68",
+      "size": 247
     },
     {
       "name": "geoip-malware.srs",
-      "sha256": "ec22db82ec415d72ecdb5dae40a00b43826706a241e47e9d98e31498a68e5a84",
-      "size": 5166
+      "sha256": "e3b8e643b0e0d263887c524030b35d5c9122b14bd11e48a6238805e620e68078",
+      "size": 5189
     }
   ]
 }
